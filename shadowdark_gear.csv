@@ -1,0 +1,46 @@
+name.en,description.en,quantity,free-to-carry,slots,cost,source,page,tags
+Acid Vial,Contains enough acid to dissolve a small amount of metal such as a link in an iron chain or part of a lock. Can be splashed on a creature in close distance dealing 1 damage for 4 turns.,2,,1,25,goblincoach,0,consumable
+Alchemist's fire (flask),"This sticky, adhesive fluid explodes when exposed to air. All creatures in close to explosion take 1d4 fire damage for three turns",1,,1,50,d3,0,consumable
+Antidote,Drinking a dose of this liquid gives you advantage on saving throws against poison for the next hour.,1,,1,25,goblincoach,0,consumable
+Arrows,Ammunition for shortbows or longbows.,20,,1,1,core,34,
+Backpack,Holds all the gear you can carry. Don't lose it.,1,,1,2,core,34,
+Ball Bearings,Tiny round balls. A creature that walks through an area where these are spread must walk at half speed or fall prone and end their movement until the next turn.,1000,,1,5,goblincoach,0,
+Block and Tackle,Two pulleys with a rope threaded between them. Used to lift heavy loads.,1,,1,1,d3,0,tool
+Bottle,Glass containers that hold one draught of liquid.,1,,1,0.3,core,34,
+Caltrops,"Tiny, triangle-shaped iron spikes. Living creatures who step on caltrops take 1 damage and can only move at half speed for 10 rounds. ",1,,1,0.5,core,34,
+Carriage,A carriage for one carter and up to four passengers. Needs two to four draft horses to pull it.,1,,0,100,d3,0,vehicle
+Cart,A simple cart to haul stuff. Needs one or two draft horses to pull it,1,,0,15,d3,0,vehicle
+Chalk,These writing implements allow you to write on most wall types.,1,,1,1,goblincoach,0,
+Charcoal,These writing implements allow you to write on most wall types.,1,,1,1,goblincoach,0,
+Climbing Gloves,These leather gloves are embedded with metal spikes for climbing trees and walls with uneven surfaces.,1,,1,5,goblincoach,0,clothing
+Coin,One gold piece (gp) is worth 10 silver pieces (sp) and 100 copper pieces (cp).,100,,1,0,core,34,
+Cold Weather Clothes,Gives you advantage to resist the effects of cold weather.,1,,1,10,goblincoach,0,clothing
+Crossbow bolts,Ammunition for crossbows.,20,,1,1,core,34,
+Crowbar,Grants advantage on checks to pry open stuck objects.,1,,1,0.5,core,34,tool
+Disguise Kit,"Cosmetics, hair dye, and small props that let you create disguises that slightly change your physical appearance.",1,,1,25,d3,0,clothing
+Draft Horse,A horse to pull a cart,1,,0,50,d3,0,animal
+Flask,Glass containers that hold one draught of liquid.,1,,1,0.3,core,34,
+Flint and steel,"A small fire starter. With it, routine attempts to light a fire always succeed.",1,,1,0.5,core,34,tool
+Gem,Gems come in numerous varieties and are very valuable.,10,,1,0,core,34,
+Grappling hook,"A rope anchor with three, curved tines.",1,,1,1,core,34,tool
+Holy Water Flask,"Blessed by a priest of a lawful deity, undead will avoid an area where it has been emptied for a day. Splashing the contents on an undead creature directly deals 1d4 damage to it.",1,,1,25,goblincoach,0,consumable
+Hunting Trap,An unaware creature stepping on this trap takes 1d4 damage and must pry it open with a DC 11 STR check to be able to move again.,1,,1,5,goblincoach,0,tool
+Iron spikes,Strong spikes. Each has a hole for threading rope. Can be hammered in with weapons or other iron spikes.,10,,1,1,core,34,tool
+Lantern,"Casts light up to a double near distance (see Light, pg. 84). Requires oil. Has a shutter to hide the light.",1,,1,0.5,core,34,
+Lock,Every lock comes with exactly one key,1,,1,10,d3,0,
+Magnifying Glass,Allows you examine the fine details of an object you examine. You can also light a fire on a sunny day by focusing sunlight on some kindling.,1,,1,50,goblincoach,0,tool
+Manacles,These metal restraints can bind a creature. Escaping (DEX) or breaking (STR) the manacles requires a successful DC 20 check.,1,,1,2,d3,0,
+Mining Helmet,"Uses oil to make light in a near area. If you are hit with a powerful attack on the head, it may fall off and break.",1,,1,25,goblincoach,0,clothing
+Mining Pick,"Grants advantage to extract valuable ores or gems from stone. Deals 1d3 damage if used as a weapon, but it will break on a natural 1.",1,,1,10,goblincoach,0,tool
+Mirror,"A small, polished mirror.",1,,1,10,core,34,
+"Oil, flask","Fuels a lantern for one hour of real time. One flask covers a close area and burns for 4 rounds, dealing 1d4 damage each round.",1,,1,0.5,core,34,
+Perfume,Perfume changes your smell (for the better or worse).,1,,1,5,d3,0,consumable
+Pole,"Wooden, 10ft long.",1,,1,0.5,core,34,
+Ram (portable),ADV on checks to break down a door,1,,3,4,d3,0,tool
+Rations,One day of food and water supply for one person.,3,,1,0.5,core,34,
+Riding Horse,A horse to ride. May panic in battle,1,,0,75,d3,0,"animal, mount"
+Rope,"Hemp, 60ft long.",1,,1,1,core,34,
+Shovel,"Grants advantage to move soil, sand, and loose rocks. Deals 1d3 damage if used as a weapon, but it will break on a natural 1.",1,,1,10,goblincoach,0,tool
+Steel Mirror,Can be used to look around corners or signal with light.,1,,1,5,goblincoach,0,
+Torch,"Sheds light to a near distance (see Light Sources, pg. 84). Burns for one hour of real time.",2,,1,0.5,core,34,
+Warhorse,A horse to ride in battle,1,,0,400,d3,0,"animal, mount"

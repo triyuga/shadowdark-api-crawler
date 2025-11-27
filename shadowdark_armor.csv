@@ -1,0 +1,7 @@
+name.en,description.en,properties,ac,slots,cost,source,page,tags
+Chainmail,,"Disadv on stealth, swim",13 + DEX mod,2,60,core,36,
+Leather Armor,,,11 + DEX mod,1,10,core,36,
+Mithral Plate mail,,"No swim, disadv stealth",15,2,520,core,36,
+Mithral Chainmail,,"Disadv on stealth, swim",13 + DEX mod,1,240,core,36,
+Plate mail,,"No swim, disadv stealth",15,3,130,core,36,
+Shield,,Occupies one hand,+2,1,10,core,36,
